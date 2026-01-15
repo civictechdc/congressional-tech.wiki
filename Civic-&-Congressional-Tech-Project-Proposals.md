@@ -1,5 +1,3 @@
-# Civic & Congressional Tech Project Proposals
-
 We're establishing a relationship with key technical personel in and around congress, this is an aggregated list of problems that have been identified, and are potential project ideas.
 
 **Overarching Goal:** Enhance congressional operations, transparency, and public access to information through targeted civic technology projects.
